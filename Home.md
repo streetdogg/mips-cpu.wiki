@@ -1,1 +1,1 @@
-Welcome to the cpu wiki!
+This is a 32-Bit CPU implementation.
